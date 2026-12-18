@@ -247,10 +247,11 @@ footer .wrap{display:flex;justify-content:space-between;padding:22px 28px;color:
   </div>
   <div class="note"><b>Questions I am working on</b>
     <ul>
-      <li>The exact worst-case linear rate of the circumcentered-reflection method for three or more subspaces, and a sharp local rate for two convex sets under a linear error bound. The two-subspace case is settled in <a href="https://arxiv.org/abs/2606.07888">arXiv:2606.07888</a>.</li>
-      <li>A uniform recurrence for the fixed points of the Josephus function for every step size, extending the base-3/2 description for J<sub>3</sub> and the 3-adic recurrence for J<sub>4</sub>.</li>
-      <li>Which projection and circumcenter schemes, besides alternating projections, converge finitely under infeasibility and an error bound.</li>
+      <li><b>Sharp rates for circumcentered reflections.</b> For two subspaces the worst-case linear rate of CRM is known exactly, in terms of the Friedrichs angle and the largest principal angle (<a href="https://arxiv.org/abs/2606.07888">arXiv:2606.07888</a>). For three or more subspaces there is no such formula, and for a convex set meeting an affine subspace the available rates come from error bounds and are not known to be sharp.</li>
+      <li><b>Fixed points of the Josephus function.</b> The fixed points of J<sub>3</sub> have a base-3/2 description and those of J<sub>4</sub> a 3-adic recurrence (<a href="https://arxiv.org/abs/2607.01270">arXiv:2607.01270</a>). I would like one recurrence that works for every step size.</li>
+      <li><b>Finite termination.</b> Which projection and circumcenter schemes, besides alternating projections, stop after finitely many steps when the sets do not meet and an error bound holds.</li>
     </ul>
+    <p style="margin:10px 0 0">I test each conjecture numerically, in Julia, before trying to prove it; the code is on <a href="https://github.com/Yunierbello">GitHub</a>.</p>
   </div>
 </div></section>
 
