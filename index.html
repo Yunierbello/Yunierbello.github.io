@@ -148,6 +148,8 @@ ul.dash li::before{content:"–";position:absolute;left:0;color:var(--faint)}
 .kv > div{padding:12px 0;border-bottom:1px solid var(--line)}
 .kv .k{font-weight:600;font-size:14px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.kv-contact{grid-template-columns:110px 1fr}
+.kv a,.kv div{overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);background:var(--band)}
 footer .wrap{display:flex;justify-content:space-between;padding:22px 28px;color:var(--muted);font-size:13px}
 @media (max-width:860px){
@@ -163,7 +165,7 @@ footer .wrap{display:flex;justify-content:space-between;padding:22px 28px;color:
   .hero h1{font-size:2.2rem}
   .facts{grid-template-columns:1fr 1fr}
   .cards,.two{grid-template-columns:1fr}
-  .row,.row.wide,.pubyear,.kv{grid-template-columns:1fr;gap:4px}
+  .row,.row.wide,.pubyear,.kv,.kv-contact{grid-template-columns:1fr;gap:4px}
   .feat{grid-template-columns:1fr}
   .thumb{height:84px}
   .thumb.img{height:auto;max-width:220px;aspect-ratio:1}
@@ -342,7 +344,7 @@ footer .wrap{display:flex;justify-content:space-between;padding:22px 28px;color:
     <div>
       <h2>Contact</h2>
       <p class="lede">I am happy to hear about collaborations, seminar invitations and prospective Ph.D. students. Email is the best way to reach me.</p>
-      <div class="kv" style="grid-template-columns:110px 1fr">
+      <div class="kv kv-contact">
         <div class="k" style="font-weight:400;color:var(--muted)">Email</div><div><a href="mailto:yunierbello@niu.edu">yunierbello@niu.edu</a></div>
         <div class="k" style="font-weight:400;color:var(--muted)">Office</div><div>Watson Hall 330, School of Mathematical and Statistical Sciences, Northern Illinois University, DeKalb, IL 60115</div>
         <div class="k" style="font-weight:400;color:var(--muted)">Phone</div><div>(815) 753-6764</div>
@@ -353,7 +355,7 @@ footer .wrap{display:flex;justify-content:space-between;padding:22px 28px;color:
   </div>
 </div></section>
 </main>
-<footer><div class="wrap"><span>© 2026 Yunier Bello-Cruz</span><span>Last updated November 2026 · <a href="#about">Back to top ↑</a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 Yunier Bello-Cruz</span><span>Last updated December 2026 · <a href="#about">Back to top ↑</a></span></div></footer>
 <script>
 (function(){
   var b=document.getElementById('theme');
